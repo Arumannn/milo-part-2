@@ -1,6 +1,9 @@
-# Milo's Adventure - Part 2
+# MILO NEED YOUR HELP - Chapter 2: The Hidden Rulebook
 
 ## Language: 日本語 (Japanese)
+
+## Introduction
+こんにちは！ミロです。起きて、このシステムに何かおかしいを感じました。あなたに冒険を読んでもらいたいです。10つの章があります。ここから始めて、各章のNext Partリンクをフォローしてください。助けてくれてありがとう！
 
 ## Story
 This part of Milo's adventure is written in 日本語 (Japanese).
